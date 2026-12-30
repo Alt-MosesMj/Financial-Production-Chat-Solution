@@ -6,7 +6,8 @@ An enterprise AI architecture illustrating a customer-facing conversational plat
 
 ## Architecture
 
-![Customer-Facing AI Agent Platform Architecture](architecture.png)
+<img width="2562" height="1412" alt="customer_facing_ai_agent_architecture-01 - Enterprise Architecture drawio" src="https://github.com/user-attachments/assets/5668e79e-d429-4330-936c-3b2381426e6b" />
+
 
 ## Key Components
 
